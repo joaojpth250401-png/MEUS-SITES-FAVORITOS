@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Meus sites favoritos</title>
+
+    <style>
+
+        body {
+            background-color: #f2f2f2;
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .site {
+            background-color: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 15px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px gray;
+        }
+
+        img {
+            width: 250px;
+            height: 150px;
+            border-radius: 10px;
+        }
+
+        a {
+            text-decoration: none;
+            color: blue;
+            font-weight: bold;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Meus sites favoritos: João Pedro</h1>
+
+    <div class="site">
+        <h2>YouTube</h2>
+
+        <img src="youtube.png" alt="YouTube">
+
+        <br><br>
+
+        <a href="https://www.youtube.com" target="_blank">
+            Acessar YouTube
+        </a>
+    </div>
+
+    <div class="site">
+        <h2>Google</h2>
+
+        <img src="Google_.png" alt="Google">
+
+        <br><br>
+
+        <a href="https://www.google.com" target="_blank">
+            Acessar Google
+        </a>
+    </div>
+
+    <div class="site">
+        <h2>Netflix</h2>
+
+        <img src="Netflix-new-icon.png" alt="Netflix">
+
+        <br><br>
+
+        <a href="https://www.netflix.com/br/" target="_blank">
+            Acessar Netflix
+        </a>
+    </div>
+
+    <div class="site">
+        <h2>Instagram</h2>
+
+        <img src="Instagram_icon.png" alt="Instagram">
+
+        <br><br>
+
+        <a href="https://www.instagram.com" target="_blank">
+            Acessar Instagram
+        </a>
+    </div>
+
+    <div class="site">
+        <h2>Spotify</h2>
+
+        <img src="spotify_logo_icon_189218.png.webp" alt="Spotify">
+
+        <br><br>
+
+        <a href="https://www.spotify.com/br/" target="_blank">
+            Acessar Spotify
+        </a>
+    </div>
+
+</body>
+
+</html>
